@@ -1,4 +1,4 @@
-# Using OData filters to find the pages you need
+# Using OData filters to find the information you need
 
 The OData version supported by Microsoft Graph is v4.0:
 

@@ -2,7 +2,7 @@
 
 Exploring Use Cases for OneNoteUtilitiesGraph
 
-## [[Using OData filters to find the pages you need]]
+## [[Using OData filters to find the information you need]]
 
 ## [[Creating content from the command line]]
 

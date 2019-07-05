@@ -19,3 +19,13 @@ $NoteBook = New-ONNoteBook -DisplayName (Get-Date).Year
     }
 }
 ```
+### Example - Creating a new Page in a 'Daily Notes' Section named for today
+```PowerShell
+Import-Module OneNoteUtilitiesGraph
+#Create reference for 'Daily Notes'
+$DailyNotes = Get-ONSections "displayname eq 'Daily Notes'"
+#Create new XML page
+$XmlPage = New-ONPageXML -Title (Get-Date).toString("d")
+#Create OneNote Page
+$TodaysPage = New-ONPage -Page $XmlPage -Uri $DailyNotes.pagesURL
+```

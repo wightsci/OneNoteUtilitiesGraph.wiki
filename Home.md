@@ -8,3 +8,5 @@ Exploring Use Cases for OneNoteUtilitiesGraph
 
 ### [[Creating content from scripts]]
 
+### [[Using the pipeline]]
+
